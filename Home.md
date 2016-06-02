@@ -8,7 +8,7 @@ The Arduino collects a series byte signals in a certain amount of time from the 
 <img src=https://github.com/WuhanMonkey/Cell-Counter/blob/master/cellcounter.png width=400 height=700 />
 
 
-In the image above, the application contains two button and three text field. 
+In the image above, it shows the application entry which is also the only fragment application has. It contains two button sand three text fields. 
 
 The calibration button will calibrate the base value using the series data received from Arduino by taking the minimum value. 
 
